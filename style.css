@@ -1,0 +1,125 @@
+.container{
+    height: 400px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    align-items: center;
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.btn{
+    margin-top: 10px;
+}
+
+input{
+    margin: 5px;
+}
+
+.container1{
+     height: 600px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    align-items: center;
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.container2{
+     height: 370px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    align-items: center;
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.container3{
+     height: 370px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    align-items: center;
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.container4{
+     height: 600px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    align-items: center;
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.container5{
+     height: 385px;
+    width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    align-items: center;
+    padding: 30px;
+    margin-top: 10px;
+}
+
+.dabitcard{
+    height: 250px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}   
+
+#bankname{
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#cardnumber{
+    color: red;
+}
+
+.photo{
+    height: 55px;
+    width: 80px;
+    background-image: url("kuldeep\ signature.jpg");
+    background-size: cover;
+    margin-left: 75px;
+    text-align: center;
+    align-items: center;
+}
+
+.container6{
+    height: 200px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}   
+
+.container7{
+    height: 300px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-image: url("ksbank.jpg");
+    background-size: cover;
+}   
+
